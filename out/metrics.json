@@ -1,0 +1,908 @@
+{
+ "engine": {
+  "units": 2036,
+  "clean": 1745,
+  "defects": 291,
+  "auto_clear_rate": 0.9598853868194842,
+  "false_clear_rate": 0.0005966587112171838,
+  "false_clears": 1,
+  "cleared": 1676,
+  "escalated": 360,
+  "per_class": {
+   "DUPLICATE_RESUBMISSION": {
+    "support": 36,
+    "tp": 34,
+    "fp": 1,
+    "fn": 2,
+    "precision": 0.9714285714285714,
+    "recall": 0.9444444444444444,
+    "f1": 0.9577464788732395,
+    "recall_ci": [
+     0.8185502589238878,
+     0.9846303362329332
+    ],
+    "precision_ci": [
+     0.8546659090672868,
+     0.9949386386341466
+    ]
+   },
+   "DUPLICATE_REISSUE": {
+    "support": 30,
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8864829086095221,
+     1.0
+    ],
+    "precision_ci": [
+     0.8864829086095221,
+     1.0
+    ]
+   },
+   "CREDIT_NOT_BOOKED": {
+    "support": 27,
+    "tp": 27,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8754409628553641,
+     1.0
+    ],
+    "precision_ci": [
+     0.8754409628553641,
+     1.0
+    ]
+   },
+   "PRICE_VARIANCE": {
+    "support": 36,
+    "tp": 36,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.9035781695514236,
+     1.0
+    ]
+   },
+   "QTY_SHORT": {
+    "support": 36,
+    "tp": 36,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1": 0.9863013698630138,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.8617562156243666,
+     0.9952131489450924
+    ]
+   },
+   "BUYER_VATID_WRONG": {
+    "support": 24,
+    "tp": 24,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "precision_ci": [
+     0.8620194241710247,
+     1.0
+    ]
+   },
+   "ROUNDING": {
+    "support": 30,
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8864829086095221,
+     1.0
+    ],
+    "precision_ci": [
+     0.8864829086095221,
+     1.0
+    ]
+   },
+   "MISSING_IN_LEDGER": {
+    "support": 36,
+    "tp": 36,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1": 0.9863013698630138,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.8617562156243666,
+     0.9952131489450924
+    ]
+   },
+   "NOT_IN_REGISTER": {
+    "support": 36,
+    "tp": 35,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.9722222222222222,
+    "recall": 0.9722222222222222,
+    "f1": 0.9722222222222222,
+    "recall_ci": [
+     0.8582996626496918,
+     0.9950797197044302
+    ],
+    "precision_ci": [
+     0.8582996626496918,
+     0.9950797197044302
+    ]
+   }
+  },
+  "auto_clear_ci": [
+   0.9496229545402171,
+   0.9681274008950607
+  ],
+  "false_clear_ci": [
+   0.00010532996953469833,
+   0.003372140763420123
+  ],
+  "macro_f1": 0.989174604535721,
+  "dup_recall": 0.9696969696969697,
+  "dup_recall_ci": [
+   0.8960728112941316,
+   0.9916502649240535
+  ],
+  "defects_escalated": 0.9965635738831615,
+  "defects_escalated_ci": [
+   0.9807941834602849,
+   0.9993931442438111
+  ],
+  "overpay_at_risk_eur": 206318.56,
+  "overpay_caught_eur": 198902.02
+ },
+ "baseline": {
+  "units": 2792,
+  "clean": 2501,
+  "defects": 291,
+  "auto_clear_rate": 0.42383046781287487,
+  "false_clear_rate": 0.0846286701208981,
+  "false_clears": 98,
+  "cleared": 1158,
+  "escalated": 1634,
+  "per_class": {
+   "DUPLICATE_RESUBMISSION": {
+    "support": 36,
+    "tp": 0,
+    "fp": 0,
+    "fn": 36,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     0.0,
+     0.09642183044857634
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "DUPLICATE_REISSUE": {
+    "support": 30,
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     0.0,
+     0.113517091390478
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "CREDIT_NOT_BOOKED": {
+    "support": 27,
+    "tp": 0,
+    "fp": 0,
+    "fn": 27,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     6.938893903907228e-18,
+     0.12455903714463581
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "PRICE_VARIANCE": {
+    "support": 36,
+    "tp": 0,
+    "fp": 0,
+    "fn": 36,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     0.0,
+     0.09642183044857634
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "QTY_SHORT": {
+    "support": 36,
+    "tp": 0,
+    "fp": 0,
+    "fn": 36,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     0.0,
+     0.09642183044857634
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "BUYER_VATID_WRONG": {
+    "support": 24,
+    "tp": 0,
+    "fp": 0,
+    "fn": 24,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     0.0,
+     0.13798057582897535
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "ROUNDING": {
+    "support": 30,
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "recall_ci": [
+     0.0,
+     0.113517091390478
+    ],
+    "precision_ci": [
+     0.0,
+     1.0
+    ]
+   },
+   "MISSING_IN_LEDGER": {
+    "support": 36,
+    "tp": 36,
+    "fp": 805,
+    "fn": 0,
+    "precision": 0.04280618311533888,
+    "recall": 1.0,
+    "f1": 0.08209806157354618,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.03107803938971951,
+     0.05869216132009403
+    ]
+   },
+   "NOT_IN_REGISTER": {
+    "support": 36,
+    "tp": 36,
+    "fp": 757,
+    "fn": 0,
+    "precision": 0.04539722572509458,
+    "recall": 1.0,
+    "f1": 0.08685162846803379,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.03296940112875439,
+     0.06220836067484624
+    ]
+   }
+  },
+  "auto_clear_ci": [
+   0.4045944300108843,
+   0.44330014344238317
+  ],
+  "false_clear_ci": [
+   0.06993884046910222,
+   0.10206532946249604
+  ],
+  "macro_f1": 0.018772187782397774,
+  "dup_recall": 0.0,
+  "dup_recall_ci": [
+   0.0,
+   0.05500446725160935
+  ],
+  "defects_escalated": 0.6632302405498282,
+  "defects_escalated_ci": [
+   0.6071154038066071,
+   0.7150915032241512
+  ],
+  "overpay_at_risk_eur": 206318.56,
+  "overpay_caught_eur": 0
+ },
+ "engine_ci": {
+  "auto_clear_rate": [
+   0.95,
+   0.9688940092165899
+  ],
+  "false_clear_rate": [
+   0.0,
+   0.0018094089264173703
+  ],
+  "macro_f1": [
+   0.9775507008065148,
+   0.9974769289837783
+  ],
+  "dup_recall": [
+   0.9206349206349206,
+   1.0
+  ],
+  "overpay_caught_eur": [
+   102528.01999999997,
+   350376.54000000004
+  ],
+  "defects_escalated": [
+   0.988929889298893,
+   1.0
+  ],
+  "per_class": {
+   "DUPLICATE_RESUBMISSION": {
+    "precision": [
+     0.9047619047619048,
+     1.0
+    ],
+    "recall": [
+     0.8571428571428571,
+     1.0
+    ],
+    "f1": [
+     0.8985507246376813,
+     1.0
+    ]
+   },
+   "DUPLICATE_REISSUE": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     1.0,
+     1.0
+    ]
+   },
+   "CREDIT_NOT_BOOKED": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     1.0,
+     1.0
+    ]
+   },
+   "PRICE_VARIANCE": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     1.0,
+     1.0
+    ]
+   },
+   "QTY_SHORT": {
+    "precision": [
+     0.9090909090909091,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.9523809523809523,
+     1.0
+    ]
+   },
+   "BUYER_VATID_WRONG": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     1.0,
+     1.0
+    ]
+   },
+   "ROUNDING": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     1.0,
+     1.0
+    ]
+   },
+   "MISSING_IN_LEDGER": {
+    "precision": [
+     0.9090909090909091,
+     1.0
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.9523809523809523,
+     1.0
+    ]
+   },
+   "NOT_IN_REGISTER": {
+    "precision": [
+     0.9047619047619048,
+     1.0
+    ],
+    "recall": [
+     0.9090909090909091,
+     1.0
+    ],
+    "f1": [
+     0.9275362318840579,
+     1.0
+    ]
+   }
+  }
+ },
+ "baseline_ci": {
+  "auto_clear_rate": [
+   0.4057623049219688,
+   0.44417862838915473
+  ],
+  "false_clear_rate": [
+   0.0675067506750675,
+   0.10076206604572396
+  ],
+  "macro_f1": [
+   0.014881324555273578,
+   0.02283893633909851
+  ],
+  "dup_recall": [
+   0.0,
+   0.0
+  ],
+  "overpay_caught_eur": [
+   0.0,
+   0.0
+  ],
+  "defects_escalated": [
+   0.6122448979591837,
+   0.7180327868852459
+  ],
+  "per_class": {
+   "DUPLICATE_RESUBMISSION": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "DUPLICATE_REISSUE": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "CREDIT_NOT_BOOKED": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "PRICE_VARIANCE": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "QTY_SHORT": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "BUYER_VATID_WRONG": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "ROUNDING": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ]
+   },
+   "MISSING_IN_LEDGER": {
+    "precision": [
+     0.028935185185185185,
+     0.05812574139976275
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.05624296962879641,
+     0.10986547085201795
+    ]
+   },
+   "NOT_IN_REGISTER": {
+    "precision": [
+     0.031446540880503145,
+     0.05973715651135006
+    ],
+    "recall": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.06097560975609756,
+     0.11273957158962795
+    ]
+   }
+  }
+ },
+ "tau": 0.5,
+ "calibration": [
+  {
+   "tau": 0.0,
+   "cleared": 1692,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0022653059106463713,
+   "auto_clear_rate": 1.0
+  },
+  {
+   "tau": 0.05,
+   "cleared": 1630,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002351268323685723,
+   "auto_clear_rate": 0.9633569739952719
+  },
+  {
+   "tau": 0.1,
+   "cleared": 1630,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002351268323685723,
+   "auto_clear_rate": 0.9633569739952719
+  },
+  {
+   "tau": 0.15,
+   "cleared": 1630,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002351268323685723,
+   "auto_clear_rate": 0.9633569739952719
+  },
+  {
+   "tau": 0.2,
+   "cleared": 1629,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002352708309244448,
+   "auto_clear_rate": 0.9627659574468085
+  },
+  {
+   "tau": 0.25,
+   "cleared": 1629,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002352708309244448,
+   "auto_clear_rate": 0.9627659574468085
+  },
+  {
+   "tau": 0.3,
+   "cleared": 1628,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0023541500596626535,
+   "auto_clear_rate": 0.9621749408983451
+  },
+  {
+   "tau": 0.35,
+   "cleared": 1627,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0023555935781868695,
+   "auto_clear_rate": 0.9615839243498818
+  },
+  {
+   "tau": 0.4,
+   "cleared": 1619,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002367205770421463,
+   "auto_clear_rate": 0.956855791962175
+  },
+  {
+   "tau": 0.45,
+   "cleared": 1598,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0023982396261902545,
+   "auto_clear_rate": 0.9444444444444444
+  },
+  {
+   "tau": 0.5,
+   "cleared": 1596,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.00240123772253453,
+   "auto_clear_rate": 0.9432624113475178
+  },
+  {
+   "tau": 0.55,
+   "cleared": 1591,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002408765861136303,
+   "auto_clear_rate": 0.9403073286052009
+  },
+  {
+   "tau": 0.6,
+   "cleared": 1528,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0025078310968967023,
+   "auto_clear_rate": 0.9030732860520094
+  },
+  {
+   "tau": 0.65,
+   "cleared": 1487,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002576799574146576,
+   "auto_clear_rate": 0.8788416075650118
+  },
+  {
+   "tau": 0.7,
+   "cleared": 1468,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0026100634742216825,
+   "auto_clear_rate": 0.8676122931442081
+  },
+  {
+   "tau": 0.75,
+   "cleared": 1444,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0026533289276948527,
+   "auto_clear_rate": 0.8534278959810875
+  },
+  {
+   "tau": 0.8,
+   "cleared": 1421,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002696159348519863,
+   "auto_clear_rate": 0.8398345153664303
+  },
+  {
+   "tau": 0.85,
+   "cleared": 1396,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002744310499130759,
+   "auto_clear_rate": 0.8250591016548463
+  },
+  {
+   "tau": 0.9,
+   "cleared": 1355,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0028271139182079793,
+   "auto_clear_rate": 0.8008274231678487
+  },
+  {
+   "tau": 0.95,
+   "cleared": 1264,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0030300315118229277,
+   "auto_clear_rate": 0.7470449172576832
+  }
+ ],
+ "checks": [
+  {
+   "name": "Duplicate and reissue recall",
+   "target": ">= 0.95",
+   "value": 0.9696969696969697,
+   "ok": true
+  },
+  {
+   "name": "Macro-F1 gain over baseline",
+   "target": ">= +0.25",
+   "value": 0.9704024167533233,
+   "ok": true
+  },
+  {
+   "name": "False auto-clear rate",
+   "target": "<= 0.5%",
+   "value": 0.0005966587112171838,
+   "ok": true
+  },
+  {
+   "name": "Auto-clear rate of clean items",
+   "target": ">= 70%",
+   "value": 0.9598853868194842,
+   "ok": true
+  }
+ ],
+ "confusion_engine": {
+  "BUYER_VATID_WRONG|BUYER_VATID_WRONG": 24,
+  "CLEAN|CLEAR": 1675,
+  "CLEAN|DUPLICATE_RESUBMISSION": 1,
+  "CLEAN|LOW_CONFIDENCE": 68,
+  "CLEAN|NOT_IN_REGISTER": 1,
+  "CREDIT_NOT_BOOKED|CREDIT_NOT_BOOKED": 27,
+  "DUPLICATE_REISSUE|DUPLICATE_REISSUE": 30,
+  "DUPLICATE_RESUBMISSION|DUPLICATE_RESUBMISSION": 34,
+  "DUPLICATE_RESUBMISSION|MISSING_IN_LEDGER": 1,
+  "DUPLICATE_RESUBMISSION|QTY_SHORT": 1,
+  "MISSING_IN_LEDGER|MISSING_IN_LEDGER": 36,
+  "NOT_IN_REGISTER|CLEAR": 1,
+  "NOT_IN_REGISTER|NOT_IN_REGISTER": 35,
+  "PRICE_VARIANCE|PRICE_VARIANCE": 36,
+  "QTY_SHORT|QTY_SHORT": 36,
+  "ROUNDING|ROUNDING": 30
+ },
+ "confusion_baseline": {
+  "BUYER_VATID_WRONG|CLEAR": 14,
+  "BUYER_VATID_WRONG|MISSING_IN_LEDGER": 10,
+  "CLEAN|CLEAR": 1060,
+  "CLEAN|MISSING_IN_LEDGER": 684,
+  "CLEAN|NOT_IN_REGISTER": 757,
+  "CREDIT_NOT_BOOKED|MISSING_IN_LEDGER": 27,
+  "DUPLICATE_REISSUE|MISSING_IN_LEDGER": 30,
+  "DUPLICATE_RESUBMISSION|CLEAR": 15,
+  "DUPLICATE_RESUBMISSION|MISSING_IN_LEDGER": 21,
+  "MISSING_IN_LEDGER|MISSING_IN_LEDGER": 36,
+  "NOT_IN_REGISTER|NOT_IN_REGISTER": 36,
+  "PRICE_VARIANCE|CLEAR": 23,
+  "PRICE_VARIANCE|MISSING_IN_LEDGER": 13,
+  "QTY_SHORT|CLEAR": 25,
+  "QTY_SHORT|MISSING_IN_LEDGER": 11,
+  "ROUNDING|CLEAR": 21,
+  "ROUNDING|MISSING_IN_LEDGER": 9
+ }
+}

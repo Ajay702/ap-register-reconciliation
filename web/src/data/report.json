@@ -1,0 +1,1997 @@
+{
+ "dataset": {
+  "month": "November 2026",
+  "calibration_month": "October 2026",
+  "register": {
+   "RO": {
+    "documents": 698,
+    "corrections": 32
+   },
+   "PL": {
+    "documents": 696,
+    "corrections": 32
+   },
+   "GR": {
+    "documents": 701,
+    "corrections": 32
+   }
+  },
+  "register_total": 2095,
+  "ledger_rows": 2024,
+  "po_lines": 3248,
+  "receipts": 1848,
+  "units": 2036,
+  "defects": 291,
+  "injected": [
+   {
+    "defect": "clean",
+    "count": 1078,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "split_delivery",
+    "count": 324,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "service",
+    "count": 131,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "consolidated_invoice",
+    "count": 67,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "reissue_of_zeroed",
+    "count": 45,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "qty_short",
+    "count": 36,
+    "label": "QTY_SHORT"
+   },
+   {
+    "defect": "price_above_tol",
+    "count": 36,
+    "label": "PRICE_VARIANCE"
+   },
+   {
+    "defect": "missing_in_ledger",
+    "count": 36,
+    "label": "MISSING_IN_LEDGER"
+   },
+   {
+    "defect": "dup_resubmission",
+    "count": 36,
+    "label": "DUPLICATE_RESUBMISSION"
+   },
+   {
+    "defect": "price_within_tol",
+    "count": 30,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "rounding_benign",
+    "count": 30,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "rounding_material",
+    "count": 30,
+    "label": "ROUNDING"
+   },
+   {
+    "defect": "zero_reissue_dup",
+    "count": 30,
+    "label": "DUPLICATE_REISSUE"
+   },
+   {
+    "defect": "partial_credit_unbooked",
+    "count": 27,
+    "label": "CREDIT_NOT_BOOKED"
+   },
+   {
+    "defect": "not_in_register",
+    "count": 26,
+    "label": "NOT_IN_REGISTER"
+   },
+   {
+    "defect": "partial_credit_booked",
+    "count": 24,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "buyer_vat_wrong",
+    "count": 24,
+    "label": "BUYER_VATID_WRONG"
+   },
+   {
+    "defect": "zero_reissue_booked",
+    "count": 15,
+    "label": "CLEAN"
+   },
+   {
+    "defect": "ledger_double_booking",
+    "count": 10,
+    "label": "NOT_IN_REGISTER"
+   }
+  ],
+  "fx": {
+   "RO": "4.97",
+   "PL": "4.25",
+   "GR": "1"
+  }
+ },
+ "tau": 0.5,
+ "budget": 0.005,
+ "floor": 0.5,
+ "calibration": [
+  {
+   "tau": 0.0,
+   "cleared": 1692,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0022653059106463713,
+   "auto_clear_rate": 1.0
+  },
+  {
+   "tau": 0.25,
+   "cleared": 1629,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002352708309244448,
+   "auto_clear_rate": 0.9627659574468085
+  },
+  {
+   "tau": 0.5,
+   "cleared": 1596,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.00240123772253453,
+   "auto_clear_rate": 0.9432624113475178
+  },
+  {
+   "tau": 0.6,
+   "cleared": 1528,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0025078310968967023,
+   "auto_clear_rate": 0.9030732860520094
+  },
+  {
+   "tau": 0.7,
+   "cleared": 1468,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0026100634742216825,
+   "auto_clear_rate": 0.8676122931442081
+  },
+  {
+   "tau": 0.8,
+   "cleared": 1421,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.002696159348519863,
+   "auto_clear_rate": 0.8398345153664303
+  },
+  {
+   "tau": 0.9,
+   "cleared": 1355,
+   "false_clears": 0,
+   "false_clear_rate": 0.0,
+   "false_clear_upper": 0.0028271139182079793,
+   "auto_clear_rate": 0.8008274231678487
+  }
+ ],
+ "engine": {
+  "auto_clear_rate": 0.9598853868194842,
+  "auto_clear_ci": [
+   0.9496229545402171,
+   0.9681274008950607
+  ],
+  "false_clear_rate": 0.0005966587112171838,
+  "false_clear_ci": [
+   0.00010532996953469833,
+   0.003372140763420123
+  ],
+  "false_clears": 1,
+  "cleared": 1676,
+  "escalated": 360,
+  "macro_f1": 0.989174604535721,
+  "macro_f1_ci": [
+   0.9775507008065148,
+   0.9974769289837783
+  ],
+  "dup_recall": 0.9696969696969697,
+  "dup_recall_ci": [
+   0.8960728112941316,
+   0.9916502649240535
+  ],
+  "defects_escalated": 0.9965635738831615,
+  "defects_escalated_ci": [
+   0.9807941834602849,
+   0.9993931442438111
+  ],
+  "overpay_caught_eur": 198902.02,
+  "overpay_caught_ci": [
+   102528.01999999997,
+   350376.54000000004
+  ],
+  "overpay_at_risk_eur": 206318.56
+ },
+ "baseline": {
+  "auto_clear_rate": 0.42383046781287487,
+  "auto_clear_ci": [
+   0.4045944300108843,
+   0.44330014344238317
+  ],
+  "false_clear_rate": 0.0846286701208981,
+  "false_clear_ci": [
+   0.06993884046910222,
+   0.10206532946249604
+  ],
+  "false_clears": 98,
+  "cleared": 1158,
+  "escalated": 1634,
+  "macro_f1": 0.018772187782397774,
+  "macro_f1_ci": [
+   0.014881324555273578,
+   0.02283893633909851
+  ],
+  "dup_recall": 0.0,
+  "dup_recall_ci": [
+   0.0,
+   0.05500446725160935
+  ],
+  "defects_escalated": 0.6632302405498282,
+  "defects_escalated_ci": [
+   0.6071154038066071,
+   0.7150915032241512
+  ],
+  "overpay_caught_eur": 0,
+  "overpay_caught_ci": [
+   0.0,
+   0.0
+  ],
+  "overpay_at_risk_eur": 206318.56
+ },
+ "per_class": [
+  {
+   "reason": "DUPLICATE_RESUBMISSION",
+   "support": 36,
+   "engine": {
+    "precision": 0.9714285714285714,
+    "recall": 0.9444444444444444,
+    "f1": 0.9577464788732395,
+    "recall_ci": [
+     0.8185502589238878,
+     0.9846303362329332
+    ],
+    "precision_ci": [
+     0.8546659090672868,
+     0.9949386386341466
+    ],
+    "f1_ci": [
+     0.8985507246376813,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "DUPLICATE_REISSUE",
+   "support": 30,
+   "engine": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8864829086095221,
+     1.0
+    ],
+    "precision_ci": [
+     0.8864829086095221,
+     1.0
+    ],
+    "f1_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "CREDIT_NOT_BOOKED",
+   "support": 27,
+   "engine": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8754409628553641,
+     1.0
+    ],
+    "precision_ci": [
+     0.8754409628553641,
+     1.0
+    ],
+    "f1_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "PRICE_VARIANCE",
+   "support": 36,
+   "engine": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "f1_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "QTY_SHORT",
+   "support": 36,
+   "engine": {
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1": 0.9863013698630138,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.8617562156243666,
+     0.9952131489450924
+    ],
+    "f1_ci": [
+     0.9523809523809523,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "BUYER_VATID_WRONG",
+   "support": 24,
+   "engine": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "precision_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "f1_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "ROUNDING",
+   "support": 30,
+   "engine": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "recall_ci": [
+     0.8864829086095221,
+     1.0
+    ],
+    "precision_ci": [
+     0.8864829086095221,
+     1.0
+    ],
+    "f1_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "reason": "MISSING_IN_LEDGER",
+   "support": 36,
+   "engine": {
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1": 0.9863013698630138,
+    "recall_ci": [
+     0.9035781695514236,
+     1.0
+    ],
+    "precision_ci": [
+     0.8617562156243666,
+     0.9952131489450924
+    ],
+    "f1_ci": [
+     0.9523809523809523,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.04280618311533888,
+    "recall": 1.0,
+    "f1": 0.08209806157354618,
+    "f1_ci": [
+     0.05624296962879641,
+     0.10986547085201795
+    ]
+   }
+  },
+  {
+   "reason": "NOT_IN_REGISTER",
+   "support": 36,
+   "engine": {
+    "precision": 0.9722222222222222,
+    "recall": 0.9722222222222222,
+    "f1": 0.9722222222222222,
+    "recall_ci": [
+     0.8582996626496918,
+     0.9950797197044302
+    ],
+    "precision_ci": [
+     0.8582996626496918,
+     0.9950797197044302
+    ],
+    "f1_ci": [
+     0.9275362318840579,
+     1.0
+    ]
+   },
+   "baseline": {
+    "precision": 0.04539722572509458,
+    "recall": 1.0,
+    "f1": 0.08685162846803379,
+    "f1_ci": [
+     0.06097560975609756,
+     0.11273957158962795
+    ]
+   }
+  }
+ ],
+ "checks": [
+  {
+   "name": "Duplicate and reissue recall",
+   "target": ">= 0.95",
+   "value": 0.9696969696969697,
+   "ok": true
+  },
+  {
+   "name": "Macro-F1 gain over baseline",
+   "target": ">= +0.25",
+   "value": 0.9704024167533233,
+   "ok": true
+  },
+  {
+   "name": "False auto-clear rate",
+   "target": "<= 0.5%",
+   "value": 0.0005966587112171838,
+   "ok": true
+  },
+  {
+   "name": "Auto-clear rate of clean items",
+   "target": ">= 70%",
+   "value": 0.9598853868194842,
+   "ok": true
+  }
+ ],
+ "drilldown": {
+  "unit": "reg:3428675711-20261123-7D169E8BE4DD-4C",
+  "supplier": "Serwis Bałtyk S.A.",
+  "documents": [
+   {
+    "role": "original",
+    "number": "FS 3675/11/2026",
+    "ksef": "3428675711-20261123-7D169E8BE4DD-4C",
+    "kind": "invoice",
+    "date": "2026-11-23",
+    "gross": "7809.44",
+    "reason": null,
+    "xml": "    <P_1>2026-11-23</P_1>\n    <P_2>FS 3675/11/2026</P_2>\n    <P_15>7809.44</P_15>\n    <RodzajFaktury>VAT</RodzajFaktury>\n      <P_7>Kawa ziarnista 1 kg</P_7>\n      <P_8B>60</P_8B>\n      <P_9A>77.58</P_9A>\n      <P_11>4654.80</P_11>\n      <P_7>Papier A4 80 g, ryza</P_7>\n      <P_8B>100</P_8B>\n      <P_9A>22.62</P_9A>\n      <P_11>2262.00</P_11>",
+    "ledger": {
+     "entry": "GL-PL-00581",
+     "number": "FS 3675/11/2026",
+     "gross": "7809.44",
+     "date": "2026-11-28"
+    },
+    "baseline": "cleared for payment against GL-PL-00581"
+   },
+   {
+    "role": "correction",
+    "number": "FS 3697/11/2026",
+    "ksef": "3428675711-20261126-60AED1D97089-4A",
+    "kind": "correction",
+    "date": "2026-11-26",
+    "gross": "-7809.44",
+    "reason": "Korekta do zera: błędna cena",
+    "xml": "    <P_1>2026-11-26</P_1>\n    <P_2>FS 3697/11/2026</P_2>\n    <P_15>-7809.44</P_15>\n    <RodzajFaktury>KOR</RodzajFaktury>\n    <PrzyczynaKorekty>Korekta do zera: błędna cena</PrzyczynaKorekty>\n      <NrFaKorygowanej>FS 3675/11/2026</NrFaKorygowanej>\n      <NrKSeFFaKorygowanej>3428675711-20261123-7D169E8BE4DD-4C</NrKSeFFaKorygowanej>\n      <P_7>Kawa ziarnista 1 kg</P_7>\n      <P_8B>0</P_8B>\n      <P_9A>77.58</P_9A>\n      <P_11>0.00</P_11>\n      <P_7>Kawa ziarnista 1 kg</P_7>\n      <P_8B>60</P_8B>\n      <P_9A>77.58</P_9A>\n      <P_11>4654.80</P_11>\n      <StanPrzed>1</StanPrzed>\n      <P_7>Papier A4 80 g, ryza</P_7>\n      <P_8B>0</P_8B>\n      <P_9A>22.62</P_9A>\n      <P_11>0.00</P_11>\n      <P_7>Papier A4 80 g, ryza</P_7>\n      <P_8B>100</P_8B>\n      <P_9A>22.62</P_9A>\n      <P_11>2262.00</P_11>\n      <StanPrzed>1</StanPrzed>",
+    "ledger": null,
+    "baseline": "no exact ledger key: sent to the 'missing in ledger' queue"
+   },
+   {
+    "role": "reissue",
+    "number": "FS 3707/11/2026",
+    "ksef": "3428675711-20261128-F5E74A576EEE-1F",
+    "kind": "invoice",
+    "date": "2026-11-28",
+    "gross": "7650.77",
+    "reason": null,
+    "xml": "    <P_1>2026-11-28</P_1>\n    <P_2>FS 3707/11/2026</P_2>\n    <P_15>7650.77</P_15>\n    <RodzajFaktury>VAT</RodzajFaktury>\n      <P_7>Kawa ziarnista 1 kg</P_7>\n      <P_8B>60</P_8B>\n      <P_9A>77.58</P_9A>\n      <P_11>4654.80</P_11>\n      <P_7>Papier A4 80 g, ryza</P_7>\n      <P_8B>100</P_8B>\n      <P_9A>21.33</P_9A>\n      <P_11>2133.00</P_11>",
+    "ledger": {
+     "entry": "GL-PL-00580",
+     "number": "FS 3707/11/2026",
+     "gross": "7650.77",
+     "date": "2026-11-28"
+    },
+    "baseline": "cleared for payment against GL-PL-00580"
+   }
+  ],
+  "engine": {
+   "supplier": "Serwis Bałtyk S.A.",
+   "register": "KSeF",
+   "country": "PL",
+   "currency": "PLN",
+   "documents": [
+    {
+     "number": "FS 3675/11/2026",
+     "kind": "invoice",
+     "date": "2026-11-23",
+     "gross": "7,809.44 PLN",
+     "register_id": "3428675711-20261123-7D169E8BE4DD-4C",
+     "file": "PL/3428675711-20261123-7D169E8BE4DD-4C.xml",
+     "ledger": "GL-PL-00581"
+    },
+    {
+     "number": "FS 3697/11/2026",
+     "kind": "correction",
+     "date": "2026-11-26",
+     "gross": "-7,809.44 PLN",
+     "register_id": "3428675711-20261126-60AED1D97089-4A",
+     "file": "PL/3428675711-20261126-60AED1D97089-4A.xml",
+     "ledger": null
+    }
+   ],
+   "headline": "FS 3675/11/2026 was corrected to zero and reissued as FS 3707/11/2026, but the ledger still carries both",
+   "columns": [
+    "KSeF (effective)",
+    "Ledger"
+   ],
+   "rows": [
+    {
+     "label": "Original FS 3675/11/2026",
+     "values": [
+      "7,809.44 PLN",
+      "GL-PL-00581 7,809.44 PLN"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Correction FS 3697/11/2026",
+     "values": [
+      "-7,809.44 PLN",
+      "not booked"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Effective liability of the original",
+     "values": [
+      "0.00 PLN",
+      "7,809.44 PLN"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Reissue FS 3707/11/2026",
+     "values": [
+      "7,650.77 PLN",
+      "GL-PL-00580 7,650.77 PLN"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Reissue link",
+     "values": [
+      "FS 3707/11/2026 issued 2026-11-28 by the same supplier, same items, 2 days after the cancellation (link cost 0.04)",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Correction chain resolves to zero; the reissue replaces it",
+   "tolerance": "effective gross of the chain = 0.00",
+   "decision": "Book correction FS 3697/11/2026 (or reverse GL-PL-00581); pay only FS 3707/11/2026",
+   "owner": "AP lead"
+  },
+  "baseline_payable": "15460.21",
+  "engine_payable": "7650.77",
+  "currency": "PLN"
+ },
+ "evidence": [
+  {
+   "supplier": "Argeș Electro SA",
+   "register": "ANAF SPV",
+   "country": "RO",
+   "currency": "RON",
+   "documents": [
+    {
+     "number": "ARR 003197",
+     "kind": "invoice",
+     "date": "2026-11-07",
+     "gross": "262,616.46 RON",
+     "register_id": "5189791610",
+     "file": "RO/5189791610.xml",
+     "ledger": null
+    }
+   ],
+   "headline": "Same invoice uploaded again under a new number (ARR 003192 → ARR 003197)",
+   "columns": [
+    "Original ARR 003192",
+    "Copy ARR 003197"
+   ],
+   "rows": [
+    {
+     "label": "Register id",
+     "values": [
+      "5189765495",
+      "5189791610"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Issue date",
+     "values": [
+      "2026-11-05",
+      "2026-11-07"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Lines (item x qty)",
+     "values": [
+      "Anvelopă 315/70 R22,5 x 120; Bandă adezivă 48 mm x 200",
+      "Anvelopă 315/70 R22,5 x 120; Bandă adezivă 48 mm x 200"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Gross",
+     "values": [
+      "262,616.46 RON",
+      "262,616.46 RON"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Goods receipt",
+     "values": [
+      "NIR-RO-00566",
+      "none left"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Ledger",
+     "values": [
+      "booked as GL-RO-00097",
+      "not booked"
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Same supplier, same items, quantities and total, and fewer goods receipts than invoices",
+   "tolerance": "quantities and gross identical; item text similarity >= 0.75; within 21 days (goods) or 7 days (services)",
+   "decision": "Block payment of ARR 003197 and do not book it; ask the supplier to cancel it in ANAF SPV",
+   "owner": "AP lead",
+   "reason": "DUPLICATE_RESUBMISSION",
+   "unit": "reg:5189791610",
+   "amount_eur": 52840.33
+  },
+  {
+   "supplier": "Σταυρίδης Εμπορική Ε.Π.Ε.",
+   "register": "myDATA",
+   "country": "GR",
+   "currency": "EUR",
+   "documents": [
+    {
+     "number": "ΤΔΑ-699",
+     "kind": "invoice",
+     "date": "2026-11-13",
+     "gross": "3,498.06 EUR",
+     "register_id": "400001900129586",
+     "file": "GR/400001900129586.xml",
+     "ledger": "GL-GR-00214"
+    },
+    {
+     "number": "ΤΔΑ-722",
+     "kind": "credit",
+     "date": "2026-11-16",
+     "gross": "-3,498.06 EUR",
+     "register_id": "400001900168901",
+     "file": "GR/400001900168901.xml",
+     "ledger": null
+    }
+   ],
+   "headline": "ΤΔΑ-699 was corrected to zero and reissued as ΤΔΑ-735, but the ledger still carries both",
+   "columns": [
+    "myDATA (effective)",
+    "Ledger"
+   ],
+   "rows": [
+    {
+     "label": "Original ΤΔΑ-699",
+     "values": [
+      "3,498.06 EUR",
+      "GL-GR-00214 3,498.06 EUR"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Correction ΤΔΑ-722",
+     "values": [
+      "-3,498.06 EUR",
+      "not booked"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Effective liability of the original",
+     "values": [
+      "0.00 EUR",
+      "3,498.06 EUR"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Reissue ΤΔΑ-735",
+     "values": [
+      "3,492.03 EUR",
+      "GL-GR-00313 3,492.03 EUR"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Reissue link",
+     "values": [
+      "ΤΔΑ-735 issued 2026-11-17 by the same supplier, same items, 1 days after the cancellation (link cost 0.12)",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Correction chain resolves to zero; the reissue replaces it",
+   "tolerance": "effective gross of the chain = 0.00",
+   "decision": "Book correction ΤΔΑ-722 (or reverse GL-GR-00214); pay only ΤΔΑ-735",
+   "owner": "AP lead",
+   "reason": "DUPLICATE_REISSUE",
+   "unit": "reg:400001900129586",
+   "amount_eur": 3498.06
+  },
+  {
+   "supplier": "Mureș Distribuție SA",
+   "register": "ANAF SPV",
+   "country": "RO",
+   "currency": "RON",
+   "documents": [
+    {
+     "number": "MUP4037",
+     "kind": "invoice",
+     "date": "2026-11-25",
+     "gross": "49,128.42 RON",
+     "register_id": "5189964386",
+     "file": "RO/5189964386.xml",
+     "ledger": "GL-RO-00484"
+    },
+    {
+     "number": "MUP4061",
+     "kind": "credit",
+     "date": "2026-11-30",
+     "gross": "-5,567.89 RON",
+     "register_id": "5190039473",
+     "file": "RO/5190039473.xml",
+     "ledger": null
+    }
+   ],
+   "headline": "MUP4061 (credit note) against MUP4037 is in ANAF SPV but not booked",
+   "columns": [
+    "ANAF SPV",
+    "Ledger"
+   ],
+   "rows": [
+    {
+     "label": "Invoice MUP4037",
+     "values": [
+      "49,128.42 RON",
+      "GL-RO-00484"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "MUP4061 (credit note)",
+     "values": [
+      "-5,567.89 RON",
+      "not booked"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Effective payable",
+     "values": [
+      "43,560.53 RON",
+      "49,128.42 RON"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Reason given",
+     "values": [
+      "Retur marfă neconformă",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Every correction in the register must be booked against its invoice",
+   "tolerance": "chain gross vs booked gross within 0.05",
+   "decision": "Book MUP4061 before the next payment run (payable drops by 5,567.89 RON)",
+   "owner": "AP clerk",
+   "reason": "CREDIT_NOT_BOOKED",
+   "unit": "reg:5189964386",
+   "amount_eur": 1120.3
+  },
+  {
+   "supplier": "Μυλωνάς Τεχνική Ε.Π.Ε.",
+   "register": "myDATA",
+   "country": "GR",
+   "currency": "EUR",
+   "documents": [
+    {
+     "number": "ΤΔΑ-1544",
+     "kind": "invoice",
+     "date": "2026-11-27",
+     "gross": "2,716.72 EUR",
+     "register_id": "400001900250022",
+     "file": "GR/400001900250022.xml",
+     "ledger": "GL-GR-00552"
+    }
+   ],
+   "headline": "Απορρυπαντικό βιομηχανικό 5 L: invoiced 4.1% above the PO price",
+   "columns": [
+    "Invoice",
+    "PO PO-GR-01143"
+   ],
+   "rows": [
+    {
+     "label": "Item",
+     "values": [
+      "Απορρυπαντικό βιομηχανικό 5 L",
+      "Απορρυπαντικό βιομηχανικό 5 L"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Unit price",
+     "values": [
+      "13.85 EUR",
+      "13.30 EUR"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Quantity",
+     "values": [
+      "150",
+      "150"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "PO link",
+     "values": [
+      "inferred (confidence 0.97)",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Unit price may exceed the PO price by at most 2%",
+   "tolerance": "+2.0% of PO unit price",
+   "decision": "Approve the new price or ask for a credit of 102.30 EUR",
+   "owner": "Buyer who raised the PO",
+   "reason": "PRICE_VARIANCE",
+   "unit": "reg:400001900250022",
+   "amount_eur": 102.3
+  },
+  {
+   "supplier": "Ochrona Warta S.A.",
+   "register": "KSeF",
+   "country": "PL",
+   "currency": "PLN",
+   "documents": [
+    {
+     "number": "FS 1666/11/2026",
+     "kind": "invoice",
+     "date": "2026-11-27",
+     "gross": "60,411.08 PLN",
+     "register_id": "7982334805-20261127-D4970645AF9F-25",
+     "file": "PL/7982334805-20261127-D4970645AF9F-25.xml",
+     "ledger": "GL-PL-00560"
+    }
+   ],
+   "headline": "Szlifierka kątowa 125 mm: invoiced 150, received 137",
+   "columns": [
+    "Invoice",
+    "Receipt PZ-PL-00703"
+   ],
+   "rows": [
+    {
+     "label": "Item",
+     "values": [
+      "Szlifierka kątowa 125 mm",
+      "Szlifierka kątowa 125 mm"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Quantity",
+     "values": [
+      "150",
+      "137"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Receipt date",
+     "values": [
+      "2026-11-27",
+      "2026-11-25"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "PO link",
+     "values": [
+      "explicit reference",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Invoiced quantity may not exceed the quantity received",
+   "tolerance": "0 units",
+   "decision": "Confirm the shortfall with the warehouse; hold 4,546.28 PLN or request a credit note",
+   "owner": "Warehouse lead",
+   "reason": "QTY_SHORT",
+   "unit": "reg:7982334805-20261127-D4970645AF9F-25",
+   "amount_eur": 1069.71
+  },
+  {
+   "supplier": "Serwis Wrocław Sp. z o.o.",
+   "register": "KSeF",
+   "country": "PL",
+   "currency": "PLN",
+   "documents": [
+    {
+     "number": "FV/2026/11/0512",
+     "kind": "invoice",
+     "date": "2026-11-18",
+     "gross": "87,725.69 PLN",
+     "register_id": "3370735876-20261118-BDA3CDDDDBB5-AB",
+     "file": "PL/3370735876-20261118-BDA3CDDDDBB5-AB.xml",
+     "ledger": "GL-PL-00326"
+    }
+   ],
+   "headline": "Invoice is addressed to Wisła Serwis Sp. z o.o., but Wisła Narzędzia Sp. z o.o. ordered and booked it",
+   "columns": [
+    "Invoice",
+    "Ordered / booked by"
+   ],
+   "rows": [
+    {
+     "label": "Buyer VAT ID",
+     "values": [
+      "7559171806",
+      "7283440714"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Buyer name on invoice",
+     "values": [
+      "Wisła Narzędzia Sp. z o.o.",
+      "Wisła Narzędzia Sp. z o.o."
+     ],
+     "tripped": false
+    },
+    {
+     "label": "PO",
+     "values": [
+      "PO-PL-00747",
+      "PO-PL-00747"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "VAT on invoice",
+     "values": [
+      "16,403.99 PLN",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Buyer VAT ID must be the entity that owns the PO and the booking",
+   "tolerance": "exact match, no tolerance",
+   "decision": "Ask the supplier to correct the buyer to Wisła Narzędzia Sp. z o.o.; do not deduct 16,403.99 PLN VAT until the corrected invoice is in KSeF",
+   "owner": "Finance controller",
+   "reason": "BUYER_VATID_WRONG",
+   "unit": "reg:3370735876-20261118-BDA3CDDDDBB5-AB",
+   "amount_eur": 3859.76
+  },
+  {
+   "supplier": "Αλεξίου Τεχνική Ι.Κ.Ε.",
+   "register": "myDATA",
+   "country": "GR",
+   "currency": "EUR",
+   "documents": [
+    {
+     "number": "A-3323",
+     "kind": "invoice",
+     "date": "2026-11-06",
+     "gross": "580.12 EUR",
+     "register_id": "400001900016826",
+     "file": "GR/400001900016826.xml",
+     "ledger": "GL-GR-00054"
+    }
+   ],
+   "headline": "A-3323 (invoice): stated VAT differs from the rate times the base by 0.53",
+   "columns": [
+    "Stated",
+    "Recomputed"
+   ],
+   "rows": [
+    {
+     "label": "line 1: vatAmount = netValue x 24%",
+     "values": [
+      "76.09",
+      "75.56"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Net",
+     "values": [
+      "478.32 EUR",
+      ""
+     ],
+     "tripped": false
+    },
+    {
+     "label": "VAT total",
+     "values": [
+      "101.80 EUR",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "myDATA line VAT: line 1: vatAmount = netValue x 24%",
+   "tolerance": "0.01 per VAT category (RO, PL) or per line (GR)",
+   "decision": "Accept and book the stated VAT, or ask the supplier for a corrected invoice",
+   "owner": "Finance controller",
+   "reason": "ROUNDING",
+   "unit": "reg:400001900016826",
+   "amount_eur": 0.53
+  },
+  {
+   "supplier": "Opakowania Żywiec S.A.",
+   "register": "KSeF",
+   "country": "PL",
+   "currency": "PLN",
+   "documents": [
+    {
+     "number": "03622/2026",
+     "kind": "invoice",
+     "date": "2026-11-20",
+     "gross": "12,976.86 PLN",
+     "register_id": "1699437106-20261120-9758ED5CBB79-2C",
+     "file": "PL/1699437106-20261120-9758ED5CBB79-2C.xml",
+     "ledger": null
+    }
+   ],
+   "headline": "03622/2026 (invoice) is in KSeF but not in the ledger",
+   "columns": [
+    "KSeF",
+    "Ledger"
+   ],
+   "rows": [
+    {
+     "label": "Number",
+     "values": [
+      "03622/2026",
+      "no entry"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Gross",
+     "values": [
+      "12,976.86 PLN",
+      "-"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Issue date",
+     "values": [
+      "2026-11-20",
+      "-"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Goods receipt",
+     "values": [
+      "PZ-PL-00621",
+      ""
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Every register invoice must be booked exactly once",
+   "tolerance": "ledger rows with the same supplier and gross within 0.05",
+   "decision": "Book it, or record why not (disputed, not ours)",
+   "owner": "AP clerk",
+   "reason": "MISSING_IN_LEDGER",
+   "unit": "reg:1699437106-20261120-9758ED5CBB79-2C",
+   "amount_eur": 0.0
+  },
+  {
+   "supplier": "Făgăraș Electro SRL",
+   "register": "ANAF SPV",
+   "country": "RO",
+   "currency": "RON",
+   "documents": [],
+   "headline": "Ledger entry GL-RO-00539 (FAA 003126) has no document in ANAF SPV; nearest register document FAA 002554 is already booked as GL-RO-00538",
+   "columns": [
+    "Ledger",
+    "Closest in ANAF SPV"
+   ],
+   "rows": [
+    {
+     "label": "Supplier",
+     "values": [
+      "Făgăraș Electro SRL",
+      "Făgăraș Electro SRL"
+     ],
+     "tripped": false
+    },
+    {
+     "label": "Number",
+     "values": [
+      "FAA 003126",
+      "FAA 002554"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Gross",
+     "values": [
+      "73,074.82 RON",
+      "91,052.95 RON"
+     ],
+     "tripped": true
+    },
+    {
+     "label": "Date",
+     "values": [
+      "2026-11-27",
+      "2026-11-27"
+     ],
+     "tripped": false
+    }
+   ],
+   "rule": "Since e-invoicing became mandatory, only the register copy is a valid invoice",
+   "tolerance": "same supplier, gross within 0.05",
+   "decision": "Hold payment; ask the supplier to upload the invoice to ANAF SPV, or reverse it if it is a double booking",
+   "owner": "Finance controller",
+   "supplier_resolution": "VAT ID matches vendor master",
+   "reason": "NOT_IN_REGISTER",
+   "unit": "gl:GL-RO-00539",
+   "amount_eur": 14703.18
+  },
+  {
+   "supplier": "Παπαδόπουλος Χαρτικά Α.Ε.",
+   "register": "myDATA",
+   "country": "GR",
+   "currency": "EUR",
+   "documents": [
+    {
+     "number": "A-3602",
+     "kind": "invoice",
+     "date": "2026-11-16",
+     "gross": "733.96 EUR",
+     "register_id": "400001900125534",
+     "file": "GR/400001900125534.xml",
+     "ledger": "GL-GR-00271"
+    }
+   ],
+   "headline": "Matched, but confidence 0.47 is below the auto-clear threshold 0.50",
+   "checks": [
+    "A-3602 (invoice) = ledger GL-GR-00271: gross gap 0.00, number match 1.00, 0 days apart, supplier: name match 0.59 (next best 0.24)",
+    "goods receipt ΔΠ-GR-01258 on PO PO-GR-01103 (inferred, confidence 0.60); quantities and prices within tolerance"
+   ],
+   "decision": "Confirm the match by hand",
+   "owner": "AP clerk",
+   "rule": "Auto-clear gate",
+   "tolerance": "confidence >= 0.50",
+   "reason": "LOW_CONFIDENCE",
+   "unit": "reg:400001900125534",
+   "amount_eur": 0.0
+  }
+ ],
+ "cleared_example": {
+  "supplier": "Opakowania Żywiec S.A.",
+  "register": "KSeF",
+  "country": "PL",
+  "currency": "PLN",
+  "documents": [
+   {
+    "number": "03561/2026",
+    "kind": "invoice",
+    "date": "2026-11-05",
+    "gross": "2,134.15 PLN",
+    "register_id": "1699437106-20261105-AA0D54460A11-4D",
+    "file": "PL/1699437106-20261105-AA0D54460A11-4D.xml",
+    "ledger": "GL-PL-00042"
+   },
+   {
+    "number": "03570/2026",
+    "kind": "correction",
+    "date": "2026-11-09",
+    "gross": "-2,134.15 PLN",
+    "register_id": "1699437106-20261109-1FA985330F56-BB",
+    "file": "PL/1699437106-20261109-1FA985330F56-BB.xml",
+    "ledger": "GL-PL-00097"
+   }
+  ],
+  "headline": "Matched to the ledger",
+  "checks": [
+   "03561/2026 (invoice) = ledger GL-PL-00042: gross gap 0.00, number match 1.00, 0 days apart, supplier: VAT ID matches vendor master",
+   "03570/2026 (KOR correction) = ledger GL-PL-00097: gross gap 0.00, number match 1.00, 0 days apart, supplier: VAT ID matches vendor master",
+   "chain resolves to 0.00; reissue: 03590/2026"
+  ],
+  "unit": "reg:1699437106-20261105-AA0D54460A11-4D"
+ },
+ "misses": [
+  {
+   "unit": "gl:GL-PL-00338",
+   "truth": "NOT_IN_REGISTER",
+   "predicted": "CLEAR",
+   "defect": "ledger_double_booking",
+   "note": "second booking of FV/2026/11/1812",
+   "country": "PL",
+   "standing_order": false,
+   "why": "A second ledger booking of FV/2026/11/1812 was paired with a different register document of the same supplier and amount, so the double booking went unflagged.",
+   "score": null,
+   "engine_said": "matched to a register document",
+   "kind": "false auto-clear"
+  },
+  {
+   "unit": "reg:8771471575-20261122-A71E67F2EF44-5C",
+   "truth": "DUPLICATE_RESUBMISSION",
+   "predicted": "MISSING_IN_LEDGER",
+   "defect": "dup_resubmission",
+   "note": "same invoice resubmitted to the register under a new number",
+   "country": "PL",
+   "standing_order": false,
+   "why": "Original FS 1134/11/2026 and copy FS 1152/11/2026 were issued and uploaded on the same day. The register export carries no time, so the engine gave the goods receipt to the copy and called the original the duplicate.",
+   "score": 0.0,
+   "engine_said": "FS 1152/11/2026 (invoice) is in KSeF but not in the ledger",
+   "kind": "wrong reason"
+  },
+  {
+   "unit": "reg:400001900311701",
+   "truth": "DUPLICATE_RESUBMISSION",
+   "predicted": "QTY_SHORT",
+   "defect": "dup_resubmission",
+   "note": "same invoice resubmitted to the register under a new number",
+   "country": "GR",
+   "standing_order": false,
+   "why": "The copy ΤΔΑ-877 came back with edited line text; similarity 0.68 fell under the 0.75 threshold, so it was escalated for having no goods receipt instead of as a duplicate.",
+   "score": 0.0,
+   "engine_said": "No goods receipt matches ΤΔΑ-877",
+   "kind": "wrong reason"
+  },
+  {
+   "unit": "reg:8771471575-20261122-B75AE3D06E52-5E",
+   "truth": "CLEAN",
+   "predicted": "DUPLICATE_RESUBMISSION",
+   "defect": "clean",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "Original FS 1134/11/2026 and copy FS 1152/11/2026 were issued and uploaded on the same day. The register export carries no time, so the engine gave the goods receipt to the copy and called the original the duplicate.",
+   "score": 0.0,
+   "engine_said": "Same invoice uploaded again under a new number (FS 1152/11/2026 → FS 1134/11/2026)",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189988421",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.353,
+   "engine_said": "Matched, but confidence 0.35 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189830074",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.28,
+   "engine_said": "Matched, but confidence 0.28 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189930039",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189801046",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189881244",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189962296",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189939579",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189859386",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.415,
+   "engine_said": "Matched, but confidence 0.41 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189993328",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189767582",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189814840",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5190011201",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189893714",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189833263",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189901353",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189731895",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5189755320",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "RO",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:7404327567-20261112-3892425C319C-B8",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.415,
+   "engine_said": "Matched, but confidence 0.42 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:9828211823-20261112-C1ADBE609FE2-67",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.459,
+   "engine_said": "Matched, but confidence 0.46 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:1748388509-20261128-227195C684B5-51",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:4392343724-20261125-E2219B4A243F-6A",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "split_delivery",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:4392343724-20261121-65E41C100232-60",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.392,
+   "engine_said": "Matched, but confidence 0.39 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5225820238-20261117-3CF03C70F8A6-FE",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.37,
+   "engine_said": "Matched, but confidence 0.37 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:7581379127-20261115-C0B386A11567-0C",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:7581379127-20261123-1FD9F87933FB-C9",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:7581379127-20261123-D2B48D3910D4-3B",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:7323501446-20261109-8A7D3C860F1F-79",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:7323501446-20261121-991E837B1CB3-49",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:5326698690-20261117-3242EA6EDF6C-06",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "service",
+   "note": "",
+   "country": "PL",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900076404",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "split_delivery",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900125534",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "split_delivery",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.469,
+   "engine_said": "Matched, but confidence 0.47 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900295414",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.389,
+   "engine_said": "Matched, but confidence 0.39 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900253043",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900295537",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "clean",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.0,
+   "engine_said": "Matched, but confidence 0.00 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900046118",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.418,
+   "engine_said": "Matched, but confidence 0.42 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  },
+  {
+   "unit": "reg:400001900190630",
+   "truth": "CLEAN",
+   "predicted": "LOW_CONFIDENCE",
+   "defect": "consolidated_invoice",
+   "note": "",
+   "country": "GR",
+   "standing_order": false,
+   "why": "",
+   "score": 0.413,
+   "engine_said": "Matched, but confidence 0.41 is below the auto-clear threshold 0.50",
+   "kind": "false escalation"
+  }
+ ],
+ "misses_total": 73,
+ "miss_counts": {
+  "false auto-clear": 1,
+  "wrong reason": 2,
+  "false escalation": 70
+ },
+ "robustness": [
+  {
+   "seed": 11,
+   "units": 1985,
+   "defects": 291,
+   "macro_f1": 0.9969129847578623,
+   "baseline_macro_f1": 0.019908130596841798,
+   "dup_recall": 0.9848484848484849,
+   "auto_clear_rate": 0.9545454545454546,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 78
+  },
+  {
+   "seed": 23,
+   "units": 2072,
+   "defects": 291,
+   "macro_f1": 0.9938694402164722,
+   "baseline_macro_f1": 0.019157285669273293,
+   "dup_recall": 1.0,
+   "auto_clear_rate": 0.9376754632229085,
+   "false_clear_rate": 0.0005984440454817474,
+   "false_clears": 1,
+   "errors": 112
+  },
+  {
+   "seed": 37,
+   "units": 1986,
+   "defects": 291,
+   "macro_f1": 0.9969135802469135,
+   "baseline_macro_f1": 0.019878656340946085,
+   "dup_recall": 0.9848484848484849,
+   "auto_clear_rate": 0.96047197640118,
+   "false_clear_rate": 0.0006138735420503376,
+   "false_clears": 1,
+   "errors": 68
+  },
+  {
+   "seed": 41,
+   "units": 1980,
+   "defects": 291,
+   "macro_f1": 0.9953909147426416,
+   "baseline_macro_f1": 0.020278638764286497,
+   "dup_recall": 0.9848484848484849,
+   "auto_clear_rate": 0.9573712255772646,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 73
+  },
+  {
+   "seed": 53,
+   "units": 1987,
+   "defects": 291,
+   "macro_f1": 1.0,
+   "baseline_macro_f1": 0.020036213042960698,
+   "dup_recall": 1.0,
+   "auto_clear_rate": 0.9628537735849056,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 63
+  },
+  {
+   "seed": 67,
+   "units": 1988,
+   "defects": 291,
+   "macro_f1": 1.0,
+   "baseline_macro_f1": 0.019812655839342275,
+   "dup_recall": 1.0,
+   "auto_clear_rate": 0.9457866823806718,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 92
+  },
+  {
+   "seed": 79,
+   "units": 1947,
+   "defects": 291,
+   "macro_f1": 0.9968701095461658,
+   "baseline_macro_f1": 0.020032887009631198,
+   "dup_recall": 1.0,
+   "auto_clear_rate": 0.961352657004831,
+   "false_clear_rate": 0.0012547051442910915,
+   "false_clears": 2,
+   "errors": 66
+  },
+  {
+   "seed": 83,
+   "units": 2012,
+   "defects": 291,
+   "macro_f1": 0.9969129847578623,
+   "baseline_macro_f1": 0.01950799343595227,
+   "dup_recall": 0.9848484848484849,
+   "auto_clear_rate": 0.9523532829750145,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 83
+  },
+  {
+   "seed": 97,
+   "units": 2053,
+   "defects": 291,
+   "macro_f1": 0.9877990588940089,
+   "baseline_macro_f1": 0.019235879247201267,
+   "dup_recall": 0.9545454545454546,
+   "auto_clear_rate": 0.9597048808172531,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 74
+  },
+  {
+   "seed": 101,
+   "units": 1978,
+   "defects": 291,
+   "macro_f1": 0.9953909147426416,
+   "baseline_macro_f1": 0.020281031648170984,
+   "dup_recall": 0.9848484848484849,
+   "auto_clear_rate": 0.966212211025489,
+   "false_clear_rate": 0.0,
+   "false_clears": 0,
+   "errors": 58
+  }
+ ]
+}
